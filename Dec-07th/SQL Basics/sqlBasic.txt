@@ -1,0 +1,5 @@
+SELECT * FROM Employees where Department='Finance';
+
+SELECT * FROM Employees where SALARY>50000;
+
+SELECT * FROM Employees where Department='IT' AND city='Bangalore';
