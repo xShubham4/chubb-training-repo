@@ -9,3 +9,4 @@ This is my Chubb Repository. It is meant to keep daily updates of the .Net FSD t
 | 07-12 | Git/GitHub + Database queries (hands-on) and RDBMS concepts |
 | 08-12 | MS SQL + MongoDB Concepts and Practice |
 | 09-12 | SDLC and Agile documentation |
+| 10-12 | JavaScript fundamentals and practice, HTML/CSS portfolio, and Angular components and data binding |
