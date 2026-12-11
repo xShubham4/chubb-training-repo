@@ -1,0 +1,17 @@
+<h1>Student Marks Management</h1>
+
+<h2>Parent Component | Result Summary</h2>
+
+<p>Student Name: {{ name }}</p>
+<p>Total Marks: {{ totalMarks() }}</p>
+<p>Percentage: {{ percentage().toFixed(2) }}%</p>
+<p>Result: {{ result() }}</p>
+<app-student
+  [mathematics]="marks.mathematics"
+  [science]="marks.science"
+  [english]="marks.english"
+  (marksChanged)="onMarksChanged($event)"
+  (marksReset)="onMarksReset()"
+/>
+
+<router-outlet />
