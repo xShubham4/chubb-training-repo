@@ -1,0 +1,24 @@
+<h2>Product Details</h2>
+
+@if (product) {
+
+    <img [src]="product.image" [alt]="product.name" width="300" height="225">
+
+    <p>Product ID: {{ product.id }}</p>
+    <p>Product: {{ product.name }}</p>
+    <p>Category: {{ product.category }}</p>
+    <p>Price: ₹{{ product.price }}</p>
+
+    <button (click)="addToCart()">Add to Cart</button>
+
+} @else {
+
+    <h3>Product Not Found</h3>
+
+    <p>No product found with ID {{ productId }} and name {{ productName }}</p>
+
+}
+
+<button (click)="goBack()">
+    Back to Products
+</button>

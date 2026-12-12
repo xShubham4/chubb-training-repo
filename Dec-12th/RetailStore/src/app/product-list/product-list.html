@@ -1,0 +1,68 @@
+<h2>Results</h2>
+
+@if (searchText) {
+    <p class="result-info">{{ products.length }} results for "{{ searchText }}"</p>
+} @else {
+    <p class="result-info">Showing all {{ products.length }} products</p>
+}
+
+<div class="product-grid">
+
+    @for (product of products; track product.id) {
+
+        <div class="product-card">
+
+            <a [routerLink]="['/products', product.id, product.name]">
+                <img [src]="product.image" [alt]="product.name">
+            </a>
+
+            <div class="card-body">
+
+                <div class="swatches">
+                    @for (color of product.colors; track color) {
+                        <span class="swatch" [style.background-color]="color"></span>
+                    }
+                </div>
+
+                <p class="brand">{{ product.brand }}</p>
+
+                <a class="title" [routerLink]="['/products', product.id, product.name]">
+                    {{ product.name }}
+                </a>
+
+                <p class="rating">
+                    {{ product.rating }}
+                    <span class="stars">{{ productService.getStars(product.rating) }}</span>
+                    <span class="review-count">({{ product.reviewCount }})</span>
+                </p>
+
+                @if (product.isLimitedDeal) {
+                    <span class="deal-badge">Limited time deal</span>
+                }
+
+                <p class="price">₹{{ product.price.toLocaleString('en-IN') }}</p>
+
+                <p class="mrp">
+                    <s>₹{{ product.originalPrice.toLocaleString('en-IN') }}</s>
+                    <span class="discount">({{ product.discountPercent }}% off)</span>
+                </p>
+
+                @if (product.isPrime) {
+                    <p class="prime">✔ prime</p>
+                }
+
+                <p class="delivery">FREE delivery <strong>{{ product.deliveryText }}</strong></p>
+
+                <button (click)="addToCart(product.id)">Add to Cart</button>
+
+            </div>
+
+        </div>
+
+    } @empty {
+
+        <p>No products found.</p>
+
+    }
+
+</div>

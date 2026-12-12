@@ -1,0 +1,58 @@
+<h2>Contact Us</h2>
+
+<h3>Our Details</h3>
+
+<p>Address: 12 Market Street, Kolkata, West Bengal</p>
+<p>Phone: +91 98765 43210</p>
+<p>Email: support&#64;retailstore.com</p>
+
+<h3>Send Us a Message</h3>
+
+@if (isSubmitted) {
+    <p>Thank you, {{ submittedName }}. We have received your message.</p>
+}
+
+<form #contactForm="ngForm" (ngSubmit)="submitForm()">
+
+    <p>
+        <label>Name:</label>
+        <input type="text"
+               name="name"
+               [(ngModel)]="contact.name"
+               required
+               #contactName="ngModel">
+    </p>
+
+    @if (contactName.invalid && contactName.touched) {
+        <p>Name is required</p>
+    }
+
+    <p>
+        <label>Email:</label>
+        <input type="email"
+               name="email"
+               [(ngModel)]="contact.email"
+               required
+               email
+               #contactEmail="ngModel">
+    </p>
+
+    @if (contactEmail.invalid && contactEmail.touched) {
+        <p>Enter a valid email</p>
+    }
+
+    <p>
+        <label>Message:</label>
+        <textarea name="message"
+                  [(ngModel)]="contact.message"
+                  required
+                  #contactMessage="ngModel"></textarea>
+    </p>
+
+    @if (contactMessage.invalid && contactMessage.touched) {
+        <p>Message is required</p>
+    }
+
+    <button type="submit" [disabled]="contactForm.invalid">Submit</button>
+
+</form>

@@ -1,0 +1,74 @@
+<img src="https://picsum.photos/seed/banner/1000/250" alt="Big Sale Banner" class="banner">
+
+<h2>Shop by Category</h2>
+
+<div class="category-row">
+    @for (category of categories; track category) {
+
+        <a [routerLink]="['/products']" [queryParams]="{ search: category }">
+            {{ category }}
+        </a>
+
+    }
+</div>
+
+<h2>Top Deals for You</h2>
+
+<div class="product-grid">
+
+    @for (product of featuredProducts; track product.id) {
+
+        <div class="product-card">
+
+            <a [routerLink]="['/products', product.id, product.name]">
+                <img [src]="product.image" [alt]="product.name">
+            </a>
+
+            <div class="card-body">
+
+                <div class="swatches">
+                    @for (color of product.colors; track color) {
+                        <span class="swatch" [style.background-color]="color"></span>
+                    }
+                </div>
+
+                <p class="brand">{{ product.brand }}</p>
+
+                <a class="title" [routerLink]="['/products', product.id, product.name]">
+                    {{ product.name }}
+                </a>
+
+                <p class="rating">
+                    {{ product.rating }}
+                    <span class="stars">{{ productService.getStars(product.rating) }}</span>
+                    <span class="review-count">({{ product.reviewCount }})</span>
+                </p>
+
+                @if (product.isLimitedDeal) {
+                    <span class="deal-badge">Limited time deal</span>
+                }
+
+                <p class="price">₹{{ product.price.toLocaleString('en-IN') }}</p>
+
+                <p class="mrp">
+                    <s>₹{{ product.originalPrice.toLocaleString('en-IN') }}</s>
+                    <span class="discount">({{ product.discountPercent }}% off)</span>
+                </p>
+
+                @if (product.isPrime) {
+                    <p class="prime">✔ prime</p>
+                }
+
+                <p class="delivery">FREE delivery <strong>{{ product.deliveryText }}</strong></p>
+
+                <button (click)="addToCart(product.id)">Add to Cart</button>
+
+            </div>
+
+        </div>
+
+    }
+
+</div>
+
+<a routerLink="/products" class="see-all">See all products</a>

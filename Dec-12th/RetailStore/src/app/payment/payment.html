@@ -1,0 +1,73 @@
+<h2>Payment</h2>
+
+@if (isOrderPlaced) {
+
+    <h3>ORDER PLACED SUCCESSFULLY</h3>
+
+    <p>Amount paid: ₹{{ orderTotal }}</p>
+
+    <a routerLink="/">Back to Home</a>
+
+} @else if (cartService.cartItems.length === 0) {
+
+    <p>Your cart is empty, so there is nothing to pay for.</p>
+
+    <a routerLink="/products">Go to Products</a>
+
+} @else {
+
+    <h3>Amount to pay: ₹{{ cartService.getTotalAmount() }}</h3>
+
+    <p>This is a mock payment. Enter any 16 digits, and never a real card number.</p>
+
+    <form #paymentForm="ngForm" (ngSubmit)="placeOrder()">
+
+        <p>
+            <label>Card Holder Name:</label>
+            <input type="text"
+                   name="cardHolderName"
+                   [(ngModel)]="payment.cardHolderName"
+                   required>
+        </p>
+
+        <p>
+            <label>Card Number:</label>
+            <input type="text"
+                   name="cardNumber"
+                   [(ngModel)]="payment.cardNumber"
+                   required
+                   pattern="[0-9]{16}"
+                   #cardNumber="ngModel">
+        </p>
+
+        @if (cardNumber.invalid && cardNumber.touched) {
+            <p>Card number must be exactly 16 digits</p>
+        }
+
+        <p>
+            <label>Expiry (MM/YY):</label>
+            <input type="text"
+                   name="expiryDate"
+                   [(ngModel)]="payment.expiryDate"
+                   required>
+        </p>
+
+        <p>
+            <label>CVV:</label>
+            <input type="password"
+                   name="cvv"
+                   [(ngModel)]="payment.cvv"
+                   required
+                   pattern="[0-9]{3}"
+                   #cvv="ngModel">
+        </p>
+
+        @if (cvv.invalid && cvv.touched) {
+            <p>CVV must be exactly 3 digits</p>
+        }
+
+        <button type="submit" [disabled]="paymentForm.invalid">Pay Now</button>
+
+    </form>
+
+}
