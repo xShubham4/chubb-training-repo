@@ -1,0 +1,119 @@
+<div class="card">
+
+    <h2 class="card-header">Employee Work Experience</h2>
+
+    <form class="card-body"
+          [formGroup]="employeeForm"
+          (ngSubmit)="submitForm()">
+
+        <label>Employee Name</label>
+        <input type="text" formControlName="employeeName">
+
+        @if (employeeForm.controls.employeeName.invalid &&
+             employeeForm.controls.employeeName.touched) {
+            <p class="error">Employee name is required.</p>
+        }
+
+        <label>Email</label>
+        <input type="email" formControlName="email">
+
+        @if (employeeForm.controls.email.invalid &&
+             employeeForm.controls.email.touched) {
+            <p class="error">Enter a valid email address.</p>
+        }
+
+        <div formArrayName="experiences">
+
+            @for (experience of experiences.controls; track experience; let experienceIndex = $index) {
+
+                <div class="experience-box" [formGroupName]="experienceIndex">
+
+                    <div class="experience-header">
+                        <strong>Experience {{ experienceIndex + 1 }}</strong>
+
+                        <button type="button"
+                                class="remove-link"
+                                (click)="removeExperience(experienceIndex)">
+                            Remove
+                        </button>
+                    </div>
+
+                    <label>Company Name</label>
+                    <input type="text" formControlName="companyName">
+
+                    @if (experience.controls.companyName.invalid &&
+                         experience.controls.companyName.touched) {
+                        <p class="error">Company name is required.</p>
+                    }
+
+                    <label>Designation</label>
+                    <input type="text" formControlName="designation">
+
+                    @if (experience.controls.designation.invalid &&
+                         experience.controls.designation.touched) {
+                        <p class="error">Designation is required.</p>
+                    }
+
+                    <div class="two-columns">
+
+                        <div class="column">
+                            <label>Years of Experience</label>
+                            <input type="number" formControlName="yearsOfExperience">
+
+                            @if (experience.controls.yearsOfExperience.invalid &&
+                                 experience.controls.yearsOfExperience.touched) {
+                                <p class="error">Enter 0 or more.</p>
+                            }
+                        </div>
+
+                        <div class="column">
+                            <label>Previous Salary</label>
+                            <input type="number" formControlName="previousSalary">
+
+                            @if (experience.controls.previousSalary.invalid &&
+                                 experience.controls.previousSalary.touched) {
+                                <p class="error">Enter 0 or more.</p>
+                            }
+                        </div>
+
+                    </div>
+
+                </div>
+
+            } @empty {
+                <p class="empty-text">No experience added.</p>
+            }
+
+        </div>
+
+        <button type="button"
+                class="add-button"
+                (click)="addExperience()">
+            + Add Experience
+        </button>
+
+        <hr>
+
+        <div class="total-row">
+            <span>Total Companies</span>
+            <strong>{{ totalCompanies }}</strong>
+        </div>
+
+        <div class="total-row">
+            <span>Total Experience</span>
+            <strong>{{ totalExperience }} Years</strong>
+        </div>
+
+        <button type="submit"
+                class="submit-button"
+                [disabled]="employeeForm.invalid || experiences.length === 0">
+            Submit
+        </button>
+
+        @if (submitted) {
+            <p class="success">Form submitted successfully!</p>
+        }
+
+    </form>
+
+</div>

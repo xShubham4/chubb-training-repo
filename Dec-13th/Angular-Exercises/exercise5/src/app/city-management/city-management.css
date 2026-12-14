@@ -1,0 +1,25 @@
+.button-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  min-width: 400px;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 8px 16px;
+  text-align: left;
+}
+
+th {
+  background-color: #f0f0f0;
+}

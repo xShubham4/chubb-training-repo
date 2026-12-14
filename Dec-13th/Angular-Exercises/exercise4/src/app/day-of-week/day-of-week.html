@@ -1,0 +1,36 @@
+<h2>Day of the Week</h2>
+
+<div class="button-row">
+  @for (dayNumber of dayNumbers; track dayNumber) {
+    <button (click)="setDay(dayNumber)">{{ dayNumber }}</button>
+  }
+</div>
+
+<p class="result">
+  @switch (day) {
+    @case (1) {
+      Monday
+    }
+    @case (2) {
+      Tuesday
+    }
+    @case (3) {
+      Wednesday
+    }
+    @case (4) {
+      Thursday
+    }
+    @case (5) {
+      Friday
+    }
+    @case (6) {
+      Saturday
+    }
+    @case (7) {
+      Sunday
+    }
+    @default {
+      Invalid Day
+    }
+  }
+</p>
