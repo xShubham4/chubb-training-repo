@@ -1,12 +1,39 @@
-# chubb-repo
+# Chubb Training Repository
 
-This is my Chubb Repository. It is meant to keep daily updates of the .Net FSD track sessions along with documentation of class materials, assignments, and practice exercises completed during the sessions.
+This repository contains the class notes, assignments, documentation, and hands-on exercises completed during the .NET Full Stack Development (FSD) training.
 
 ## Date-wise Session Summary
 
-| Date | Topics Covered |
+| Date | Topics and Practice |
 | :--- | :--- |
-| 07-12 | Git/GitHub + Database queries (hands-on) and RDBMS concepts |
-| 08-12 | MS SQL + MongoDB Concepts and Practice |
-| 09-12 | SDLC and Agile documentation |
-| 10-12 | JavaScript fundamentals and practice, HTML/CSS portfolio, and Angular components and data binding |
+| 07-12 | Git/GitHub basics, database queries, and RDBMS concepts |
+| 08-12 | MS SQL, MongoDB concepts, indexing, and query practice |
+| 09-12 | SDLC, Agile fundamentals, SOLID principles, and design patterns |
+| 10-12 | JavaScript fundamentals, HTML/CSS portfolio practice, and Angular components and data binding |
+| 11-12 | Angular calculators, component communication, employee management, marks management, routing, and services |
+| 12-12 | Angular forms, retail store practice, and product management |
+| 14-12 | Angular exercises, employee work, reactive forms, and RxJS practice |
+
+## Repository Structure
+
+| Folder | Contents |
+| :--- | :--- |
+| `Dec-07th` | RDBMS documentation and SQL basics |
+| `Dec-08th` | MongoDB and MS SQL exercises and queries |
+| `Dec-09th` | SDLC, Agile, SOLID principles, and design pattern documentation |
+| `Dec-10th` | JavaScript exercises, a portfolio project, and Angular projects |
+| `Dec-11th/Angular` | Calculator, component communication, employee, marks, routing, and service demos |
+| `Dec-12th` | Retail store, forms demo, and product management applications |
+| `Dec-14th` | Angular exercises, employee work, reactive forms, and RxJS practice |
+
+## Angular Applications
+
+The Angular applications use npm and the Angular CLI. To run an application locally:
+
+```bash
+cd path/to/angular-project
+npm install
+ng serve
+```
+
+Open `http://localhost:4200/` in a browser. Use `npm start` when a project has a custom start script, or check the project's `package.json` for available commands.
