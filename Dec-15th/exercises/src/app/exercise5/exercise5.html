@@ -1,0 +1,7 @@
+<h3>5. Squares of even numbers, stop after five</h3>
+<button (click)="startObservable()">Start</button>
+<button (click)="stopObservable()">Stop</button>
+
+@for (square of results(); track $index) {
+  <p>{{ square }}</p>
+}

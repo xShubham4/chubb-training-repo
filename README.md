@@ -13,6 +13,7 @@ This repository contains the class notes, assignments, documentation, and hands-
 | 11-12 | Angular calculators, component communication, employee management, marks management, routing, and services |
 | 12-12 | Angular forms, retail store practice, and product management |
 | 14-12 | Angular exercises, employee work, reactive forms, and RxJS practice |
+| 15-12 | RxJS observables, observers, subscriptions, operators, `BehaviorSubject`, and Angular timer, exercise, cart, and cricket-score demos |
 
 ## Repository Structure
 
@@ -25,6 +26,7 @@ This repository contains the class notes, assignments, documentation, and hands-
 | `Dec-11th/Angular` | Calculator, component communication, employee, marks, routing, and service demos |
 | `Dec-12th` | Retail store, forms demo, and product management applications |
 | `Dec-14th` | Angular exercises, employee work, reactive forms, and RxJS practice |
+| `Dec-15th` | RxJS exercises and demos: countdown timer, observable exercises, cart and cricket-score `BehaviorSubject` demos, plus RxJS reference diagrams |
 
 ## Angular Applications
 

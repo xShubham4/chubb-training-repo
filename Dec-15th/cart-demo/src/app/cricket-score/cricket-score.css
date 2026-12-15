@@ -1,0 +1,89 @@
+.score-wrapper {
+  max-width: 720px;
+  margin: 20px auto;
+  padding: 16px;
+  border: 1px solid #e2e2e2;
+  border-radius: 14px;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.score-board {
+  padding: 24px 16px;
+  border-radius: 12px;
+  background: #1c3d2b;
+  color: #fff;
+  text-align: center;
+}
+
+.score-title {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.score-value {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.score-label {
+  margin: 10px 0 14px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.run-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.run-btn {
+  padding: 8px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.run-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.subscribers {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.subscriber-box {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.subscriber-box h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.subscriber-value {
+  margin: 12px 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sub-btn {
+  padding: 6px 16px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}

@@ -1,0 +1,7 @@
+<h3>4. Multiples of 5 every second</h3>
+<button (click)="startObservable()">Start</button>
+<button (click)="stopObservable()">Stop</button>
+
+@for (multiple of results(); track $index) {
+  <p>{{ multiple }}</p>
+}

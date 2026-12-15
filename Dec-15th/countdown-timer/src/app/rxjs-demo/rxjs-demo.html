@@ -1,0 +1,15 @@
+<div class="timer-card">
+
+  <h2 class="timer-title">Countdown Timer</h2>
+
+  <div class="timer-display">{{ displayTime() }}</div>
+
+  <p class="timer-status">{{ statusMessage() }}</p>
+
+  <div class="timer-buttons">
+    <button class="btn btn-start" (click)="startTimer()">Start Timer</button>
+    <button class="btn btn-stop" (click)="stopTimer()">Stop Timer</button>
+    <button class="btn btn-reset" (click)="resetTimer()">Reset Timer</button>
+  </div>
+
+</div>

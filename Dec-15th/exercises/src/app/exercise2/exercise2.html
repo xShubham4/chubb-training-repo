@@ -1,0 +1,6 @@
+<h3>2. Salaries above ₹50,000 using filter()</h3>
+<button (click)="startObservable()">Start</button>
+
+@for (salary of results(); track $index) {
+  <p>₹{{ salary }}</p>
+}

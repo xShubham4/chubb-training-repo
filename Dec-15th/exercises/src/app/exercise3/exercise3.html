@@ -1,0 +1,7 @@
+<h3>3. Ten numbers using interval() and take()</h3>
+<button (click)="startObservable()">Start</button>
+<button (click)="stopObservable()">Stop</button>
+
+@for (value of results(); track $index) {
+  <p>{{ value }}</p>
+}
