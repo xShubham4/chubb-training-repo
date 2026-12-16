@@ -1,0 +1,26 @@
+<h2>Post Management</h2>
+
+<input #postId type="number" placeholder="Post ID">
+<input #postTitle placeholder="Title">
+<textarea #postBody placeholder="Body"></textarea>
+
+<div>
+  <button (click)="loadPosts()">Get All</button>
+  <button (click)="getPost(postId.value)">Get By ID</button>
+  <button (click)="addPost(postTitle.value, postBody.value)">Create</button>
+  <button (click)="updatePost(postId.value, postTitle.value, postBody.value)">Update</button>
+  <button (click)="deletePost(postId.value)">Delete</button>
+</div>
+
+<p>{{ message() }}</p>
+
+@if (selectedPost(); as post) {
+  <h3>{{ post.id }}. {{ post.title }}</h3>
+  <p>{{ post.body }}</p>
+  <hr>
+}
+
+@for (post of posts(); track post.id) {
+  <h4>{{ post.id }}. {{ post.title }}</h4>
+  <p>{{ post.body }}</p>
+}
