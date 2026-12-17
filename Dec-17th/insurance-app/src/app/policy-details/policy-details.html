@@ -1,0 +1,12 @@
+@if (policy) {
+  <h2>{{ policy.name }}</h2>
+  <p>Policy Number: {{ policy.policyNumber }}</p>
+  <p>Start Date: {{ policy.startDate.toDateString() }}</p>
+  <p>Premium: ₹{{ policy.premium }}</p>
+  <p>Discount: {{ policy.discount }}%</p>
+  <p>Final Price: ₹{{ policy.premium - (policy.premium * policy.discount) / 100 }}</p>
+} @else {
+  <p>Policy not found.</p>
+}
+
+<a routerLink="/policies">Back to Policies</a>

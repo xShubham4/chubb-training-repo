@@ -1,0 +1,10 @@
+<h2>Employee Grade</h2>
+<p>{{ marks | grade }}</p>
+
+<h2>File Size</h2>
+<p>{{ bytes | fileSize }}</p>
+
+<h2>Discount</h2>
+<p>{{ 5000 | discount:20 }}</p>
+<p>{{ 1000 | discount }}</p>
+<p>{{ price | discount:25 | currency:'INR' }}</p>

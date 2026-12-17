@@ -1,0 +1,13 @@
+<h2>Available Policies</h2>
+<input [(ngModel)]="searchText" placeholder="Search policy">
+
+<ul>
+  @for (policy of filteredPolicies; track policy.id) {
+    <li>
+      {{ policy.name }} - ₹{{ policy.premium }}
+      <a [routerLink]="['/policy-details', policy.id]">View Details</a>
+    </li>
+  } @empty {
+    <li>No policies found.</li>
+  }
+</ul>
