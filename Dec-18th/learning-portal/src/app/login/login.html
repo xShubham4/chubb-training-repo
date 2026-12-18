@@ -1,0 +1,21 @@
+<h2>Login</h2>
+<p>Please login to access your dashboard.</p>
+
+<form (submit)="$event.preventDefault(); login(usernameInput.value, passwordInput.value)">
+  <p>
+    <label>Username: <input #usernameInput type="text"></label>
+  </p>
+  <p>
+    <label>Password: <input #passwordInput type="password"></label>
+  </p>
+  <button type="submit">Login</button>
+</form>
+
+@if (errorMessage()) {
+  <p>{{ errorMessage() }}</p>
+}
+
+<p>
+  Demo username: admin<br>
+  Demo password: 1234
+</p>

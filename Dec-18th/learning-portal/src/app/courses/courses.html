@@ -1,0 +1,10 @@
+<h2>Available Courses</h2>
+
+<nav>
+  <a routerLink="/courses">All</a> |
+  <a routerLink="/courses" [queryParams]="{ category: 'development' }">Development</a> |
+  <a routerLink="/courses" [queryParams]="{ category: 'cloud' }">Cloud</a> |
+  <a routerLink="/courses" [queryParams]="{ category: 'database' }">Database</a>
+</nav>
+
+<router-outlet />
