@@ -15,6 +15,8 @@ This repository contains the class notes, assignments, documentation, and hands-
 | 14-12 | Angular exercises, employee work, reactive forms, and RxJS practice |
 | 15-12 | RxJS observables, observers, subscriptions, operators, `BehaviorSubject`, and Angular timer, exercise, cart, and cricket-score demos |
 | 16-12 | Angular HTTP client practice with CRUD operations, API data services, HTTP interceptors, lifecycle events, `switchMap`, and post/user demos |
+| 17-12 | Angular lifecycle hooks, custom pipes, routing, policy management, authentication concepts, authorization, and JWT |
+| 18-12 | Angular nested routing, route guards, lazy loading, query parameters, route resolvers, and authentication exercises |
 
 ## Repository Structure
 
@@ -29,6 +31,8 @@ This repository contains the class notes, assignments, documentation, and hands-
 | `Dec-14th` | Angular exercises, employee work, reactive forms, and RxJS practice |
 | `Dec-15th` | RxJS exercises and demos: countdown timer, observable exercises, cart and cricket-score `BehaviorSubject` demos, plus RxJS reference diagrams |
 | `Dec-16th` | Angular HTTP demos for user and post management, including CRUD services, HTTP interceptors, lifecycle events, and `switchMap` reference material |
+| `Dec-17th` | Angular lifecycle hook demos, custom pipe exercises, an insurance application with routing and policy services, and authentication/JWT documentation |
+| `Dec-18th` | Learning portal with nested routes and course filtering, query parameter practice, authentication guards, lazy-loaded routes, route resolvers, and related screenshots |
 
 ## Angular Applications
 
