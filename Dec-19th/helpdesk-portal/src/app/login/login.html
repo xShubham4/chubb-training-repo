@@ -1,0 +1,16 @@
+<h2>Login</h2>
+
+<p>Username: <input #usernameInput value="emilys"></p>
+<p>Password: <input #passwordInput type="password" value="emilyspass"></p>
+
+<button (click)="submit(usernameInput.value, passwordInput.value)" [disabled]="isLoading()">
+  Login
+</button>
+
+@if (isLoading()) {
+  <p>Logging in...</p>
+}
+
+@if (errorMessage()) {
+  <p style="color: crimson">{{ errorMessage() }}</p>
+}

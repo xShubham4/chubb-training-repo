@@ -1,0 +1,11 @@
+<h2>Dashboard</h2>
+<p>Welcome, {{ profile.firstName }} {{ profile.lastName }} ({{ profile.email }})</p>
+
+<p>
+  <a routerLink="/dashboard/tickets">Tickets</a>
+  @if (isAdmin()) {
+    | <a routerLink="/dashboard/summary">Summary</a>
+  }
+</p>
+<hr>
+<router-outlet />

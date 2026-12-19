@@ -17,6 +17,7 @@ This repository contains the class notes, assignments, documentation, and hands-
 | 16-12 | Angular HTTP client practice with CRUD operations, API data services, HTTP interceptors, lifecycle events, `switchMap`, and post/user demos |
 | 17-12 | Angular lifecycle hooks, custom pipes, routing, policy management, authentication concepts, authorization, and JWT |
 | 18-12 | Angular nested routing, route guards, lazy loading, query parameters, route resolvers, and authentication exercises |
+| 19-12 | Angular IT Helpdesk Portal exercise with JWT authentication, HTTP interceptors, role-based route guards, route resolvers, nested routing, and signals |
 
 ## Repository Structure
 
@@ -33,6 +34,7 @@ This repository contains the class notes, assignments, documentation, and hands-
 | `Dec-16th` | Angular HTTP demos for user and post management, including CRUD services, HTTP interceptors, lifecycle events, and `switchMap` reference material |
 | `Dec-17th` | Angular lifecycle hook demos, custom pipe exercises, an insurance application with routing and policy services, and authentication/JWT documentation |
 | `Dec-18th` | Learning portal with nested routes and course filtering, query parameter practice, authentication guards, lazy-loaded routes, route resolvers, and related screenshots |
+| `Dec-19th` | IT Helpdesk Portal exercise PDF and Angular application with JWT login, auth interceptor, auth/admin guards, profile/ticket resolvers, nested dashboard routing, and signal-based stores |
 
 ## Angular Applications
 

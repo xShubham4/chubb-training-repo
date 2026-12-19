@@ -1,0 +1,13 @@
+@if (ticket(); as current) {
+  <h3>Ticket #{{ current.id }}</h3>
+  <p>Issue: {{ current.issue }}</p>
+  <p>Department: {{ current.department }}</p>
+  <p>Priority: {{ current.priority }}</p>
+  <p>Status: <strong>{{ current.status }}</strong></p>
+
+  @if (isAdmin() && current.status === 'Open') {
+    <button (click)="resolveTicket()">Resolve Ticket</button>
+  }
+
+  <p><a routerLink="/dashboard/tickets">Back to Tickets</a></p>
+}
