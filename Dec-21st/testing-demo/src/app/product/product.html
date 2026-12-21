@@ -1,0 +1,7 @@
+<h2>Product Price: ₹{{ price | number }}</h2>
+
+<button (click)="calculateFinalPrice()">Calculate Discount</button>
+
+@if (finalPrice() !== null) {
+  <p>Final Price: ₹{{ finalPrice() | number }}</p>
+}
