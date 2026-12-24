@@ -20,6 +20,8 @@ This repository contains the class notes, assignments, documentation, and hands-
 | 19-12 | Angular IT Helpdesk Portal exercise with JWT authentication, HTTP interceptors, role-based route guards, route resolvers, nested routing, and signals |
 | 21-12 | Angular state management with NgRx, Angular testing practice, and C#/.NET fundamentals |
 | 22-12 | C# object-oriented programming and collection exercises |
+| 23-12 | C# collections, LINQ, extension methods, and console application exercises |
+| 24-12 | ASP.NET Core MVC fundamentals and Entity Framework practice |
 
 ## Repository Structure
 
@@ -39,6 +41,30 @@ This repository contains the class notes, assignments, documentation, and hands-
 | `Dec-19th` | IT Helpdesk Portal exercise PDF and Angular application with JWT login, auth interceptor, auth/admin guards, profile/ticket resolvers, nested dashboard routing, and signal-based stores |
 | `Dec-21st` | NgRx state demo, Angular testing demo, NgRx documentation, and C#/.NET exercises |
 | `Dec-22nd` | C# console exercises covering collections, classes, inheritance, interfaces, inventory, reports, shapes, and vehicles |
+| `Dec-23rd` | C# collection exercises, LINQ-style operations, training system examples, and extension methods |
+| `Dec-24th` | ASP.NET Core .NET 10 MVC application with controllers, models, views, static assets, and related framework notes |
+
+## Technology Stack
+
+- RDBMS and SQL
+- MongoDB
+- JavaScript and TypeScript
+- Angular and RxJS
+- NgRx
+- C# and .NET
+- ASP.NET Core MVC
+- Entity Framework
+
+## Prerequisites
+
+- Node.js and npm for the JavaScript and Angular projects
+- Angular CLI for running Angular applications:
+
+```bash
+npm install -g @angular/cli
+```
+
+- .NET 10 SDK for the C# console applications and ASP.NET Core MVC project
 
 ## Angular Applications
 
@@ -51,3 +77,21 @@ ng serve
 ```
 
 Open `http://localhost:4200/` in a browser. Use `npm start` when a project has a custom start script, or check the project's `package.json` for available commands.
+
+## C# and ASP.NET Core Applications
+
+Run a C# console project:
+
+```bash
+cd path/to/console-project
+dotnet run
+```
+
+Run the ASP.NET Core MVC project:
+
+```bash
+cd Dec-24th/WebApplication1
+dotnet run
+```
+
+The application URLs are printed in the terminal when the server starts.
