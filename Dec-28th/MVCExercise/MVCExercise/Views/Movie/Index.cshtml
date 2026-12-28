@@ -1,0 +1,12 @@
+﻿<h1>Movie Information</h1>
+
+<p>Movie Name: @ViewData["MovieName"]</p>
+<p>Director: @ViewData["Director"]</p>
+<p>Genre: @ViewData["Genre"]</p>
+<p>Duration: @ViewData["Duration"]</p>
+<p>Release Year: @ViewData["ReleaseYear"]</p>
+
+<h3>ViewData value retrieved using ViewBag</h3>
+<p>@ViewBag.MovieName</p>
+
+<a asp-controller="Movie" asp-action="Recommendations">View Recommendations</a>

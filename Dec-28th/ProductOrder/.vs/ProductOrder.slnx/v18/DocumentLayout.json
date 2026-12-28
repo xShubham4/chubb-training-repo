@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Migrations\\20261228125114_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductOrder\\Migrations\\20261228125114_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|c:\\users\\kiit0001\\source\\repos\\productorder\\productorder\\data\\productordercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|solutionrelative:productorder\\data\\productordercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductOrder\\Controllers\\OrdersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProductOrder\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|c:\\users\\kiit0001\\source\\repos\\productorder\\productorder\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|solutionrelative:productorder\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|c:\\users\\kiit0001\\source\\repos\\productorder\\productorder\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|solutionrelative:productorder\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|c:\\users\\kiit0001\\source\\repos\\productorder\\productorder\\productorder.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40DB9426-C946-4503-A2A8-BAA115CCC1D7}|ProductOrder\\ProductOrder.csproj|solutionrelative:productorder\\productorder.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261228125114_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Migrations\\20261228125114_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProductOrder\\Migrations\\20261228125114_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Migrations\\20261228125114_InitialCreate.cs",
+              "RelativeToolTip": "ProductOrder\\Migrations\\20261228125114_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:51:14.523Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductOrderContext.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Data\\ProductOrderContext.cs",
+              "RelativeDocumentMoniker": "ProductOrder\\Data\\ProductOrderContext.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Data\\ProductOrderContext.cs",
+              "RelativeToolTip": "ProductOrder\\Data\\ProductOrderContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:47:10.11Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ProductOrder\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ProductOrder\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:46:51.729Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductOrder\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductOrder\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:45:50.59Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ProductOrder\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Models\\Order.cs",
+              "RelativeToolTip": "ProductOrder\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:43:56.283Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductOrder\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\Models\\Product.cs",
+              "RelativeToolTip": "ProductOrder\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T12:43:33.586Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductOrder",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
+              "RelativeDocumentMoniker": "ProductOrder\\ProductOrder.csproj",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
+              "RelativeToolTip": "ProductOrder\\ProductOrder.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-28T12:43:16.993Z",
+              "EditorCaption": "",
+              "OwnerCaption": "ProductOrder"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

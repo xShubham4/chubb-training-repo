@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\views\\vehicle\\premium.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\views\\vehicle\\premium.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|c:\\users\\kiit0001\\source\\repos\\mvcexercise\\mvcexercise\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58409D98-83E0-4B29-ACCB-7997002578BE}|MVCExercise\\MVCExercise.csproj|solutionrelative:mvcexercise\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "MVCExercise\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "MVCExercise\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:27:48.818Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Recommendations.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Movie\\Recommendations.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Movie\\Recommendations.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:29:26.073Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "MVCExercise\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "MVCExercise\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:31:49.951Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Reservation\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Reservation\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:32:18.768Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "MVCExercise\\Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "MVCExercise\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:36:12.977Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Vehicle\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Vehicle\\Index.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Vehicle\\Index.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Vehicle\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:37:06.078Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:28:40.034Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:40:08.739Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Employee\\Register.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Employee\\Register.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Employee\\Register.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Employee\\Register.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:39:49.432Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MVCExercise\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Models\\Employee.cs",
+              "RelativeToolTip": "MVCExercise\\Models\\Employee.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:38:49.715Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "MVCExercise\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "MVCExercise\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:39:19.892Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:43:52.492Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Premium.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Vehicle\\Premium.cshtml",
+              "RelativeDocumentMoniker": "MVCExercise\\Views\\Vehicle\\Premium.cshtml",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Views\\Vehicle\\Premium.cshtml",
+              "RelativeToolTip": "MVCExercise\\Views\\Vehicle\\Premium.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:37:37.054Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "MVCExercise\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\KIIT0001\\source\\repos\\MVCExercise\\MVCExercise\\Models\\Vehicle.cs",
+              "RelativeToolTip": "MVCExercise\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:35:43.954Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
