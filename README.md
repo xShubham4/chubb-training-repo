@@ -22,6 +22,8 @@ This repository contains the class notes, assignments, documentation, and hands-
 | 22-12 | C# object-oriented programming and collection exercises |
 | 23-12 | C# collections, LINQ, extension methods, and console application exercises |
 | 24-12 | ASP.NET Core MVC fundamentals and Entity Framework practice |
+| 28-12 | ASP.NET Core MVC and Web API applications, CRUD operations, Entity Framework migrations, student/employee/course models, and product/order APIs |
+| 29-12 | SQL Server connectivity and Dapper practice, EF Core transactions, product REST API, and Angular employee/product applications |
 
 ## Repository Structure
 
@@ -43,6 +45,8 @@ This repository contains the class notes, assignments, documentation, and hands-
 | `Dec-22nd` | C# console exercises covering collections, classes, inheritance, interfaces, inventory, reports, shapes, and vehicles |
 | `Dec-23rd` | C# collection exercises, LINQ-style operations, training system examples, and extension methods |
 | `Dec-24th` | ASP.NET Core .NET 10 MVC application with controllers, models, views, static assets, and related framework notes |
+| `Dec-28th` | ASP.NET Core MVC and MVC exercise projects, plus Web API projects for employees, courses, students, products, and orders with EF Core and SQL Server |
+| `Dec-29th` | Dapper and SQL Server console practice, a product REST API, and Angular employee and product applications connected to backend APIs |
 
 ## Technology Stack
 
@@ -54,6 +58,9 @@ This repository contains the class notes, assignments, documentation, and hands-
 - C# and .NET
 - ASP.NET Core MVC
 - Entity Framework
+- SQL Server
+- Dapper
+- REST APIs
 
 ## Prerequisites
 
