@@ -1,0 +1,21 @@
+<form [formGroup]="productForm" (ngSubmit)="saveProduct()">
+  <h2>{{ productId ? 'Edit' : 'Add' }} Product</h2>
+  <p class="error">{{ errorMessage() }}</p>
+
+  <label>Title <input formControlName="title"></label>
+  <label>Description <textarea formControlName="description" rows="3"></textarea></label>
+  <label>Category <input formControlName="category"></label>
+
+  <div class="row">
+    <label>Price <input type="number" step="0.01" formControlName="price"></label>
+    <label>Stock <input type="number" formControlName="stock"></label>
+  </div>
+
+  <label>Image URL <input formControlName="thumbnail"></label>
+
+  @if (productForm.invalid && productForm.touched) {
+    <p class="error">Title, category and a valid image URL are required. Price must be above 0 and stock 0 or more.</p>
+  }
+
+  <button type="submit">Save</button>
+</form>

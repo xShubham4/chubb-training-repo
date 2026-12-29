@@ -1,0 +1,27 @@
+<h2>Products</h2>
+<p>{{ errorMessage() }}</p>
+
+<div class="grid">
+  @for (product of products(); track product.id) {
+    <div class="card">
+      <a class="image-box" [routerLink]="['/products', product.id]">
+        <img [src]="product.thumbnail" [alt]="product.title">
+      </a>
+
+      <a class="title" [routerLink]="['/products', product.id]">{{ product.title }}</a>
+      <span class="category">{{ product.category }}</span>
+      <span class="price">${{ product.price }}</span>
+
+      @if (product.stock > 0) {
+        <span class="in-stock">In stock ({{ product.stock }})</span>
+      } @else {
+        <span class="out-of-stock">Out of stock</span>
+      }
+
+      <div class="actions">
+        <a class="button" [routerLink]="['/products/edit', product.id]">Edit</a>
+        <button class="button delete" (click)="deleteProduct(product.id)">Delete</button>
+      </div>
+    </div>
+  }
+</div>

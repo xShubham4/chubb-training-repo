@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0qoSKEcz2c8=",
+  "dgSpecHash": "WsvdKCr1YLo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
+  "projectFilePath": "C:\\chubb-training\\chubb-training-repo\\Dec-28th\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\KIIT0001\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\KIIT0001\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",

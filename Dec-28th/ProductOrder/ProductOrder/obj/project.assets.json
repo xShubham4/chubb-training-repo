@@ -3227,11 +3227,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
+      "projectUniqueName": "C:\\chubb-training\\chubb-training-repo\\Dec-28th\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
       "projectName": "ProductOrder",
-      "projectPath": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
+      "projectPath": "C:\\chubb-training\\chubb-training-repo\\Dec-28th\\ProductOrder\\ProductOrder\\ProductOrder.csproj",
       "packagesPath": "C:\\Users\\KIIT0001\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\KIIT0001\\source\\repos\\ProductOrder\\ProductOrder\\obj\\",
+      "outputPath": "C:\\chubb-training\\chubb-training-repo\\Dec-28th\\ProductOrder\\ProductOrder\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
