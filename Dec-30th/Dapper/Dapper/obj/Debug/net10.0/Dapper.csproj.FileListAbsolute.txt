@@ -1,0 +1,5 @@
+C:\Users\KIIT0001\source\repos\30th dec\Dapper\Dapper\obj\Debug\net10.0\Dapper.csproj.AssemblyReference.cache
+C:\Users\KIIT0001\source\repos\30th dec\Dapper\Dapper\obj\Debug\net10.0\Dapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KIIT0001\source\repos\30th dec\Dapper\Dapper\obj\Debug\net10.0\Dapper.AssemblyInfoInputs.cache
+C:\Users\KIIT0001\source\repos\30th dec\Dapper\Dapper\obj\Debug\net10.0\Dapper.AssemblyInfo.cs
+C:\Users\KIIT0001\source\repos\30th dec\Dapper\Dapper\obj\Debug\net10.0\Dapper.csproj.CoreCompileInputs.cache
